@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dynnst.github.io/ART/sitemap.xml
+Sitemap: https://dynnst.github.io/ART-site/sitemap.xml
